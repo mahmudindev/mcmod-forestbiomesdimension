@@ -4,7 +4,7 @@ plugins {
 
 loom {
     forge {
-        mixinConfig "oceanbiomesdimension.mixins.json"
+        mixinConfig "forestbiomesdimension.mixins.json"
     }
 }
 
